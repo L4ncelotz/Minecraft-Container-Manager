@@ -1,0 +1,13 @@
+# Local server data and runtime state (contains generated RCON credentials)
+.mc-data/
+.env
+
+# Build artifacts
+bin/
+*.exe
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
